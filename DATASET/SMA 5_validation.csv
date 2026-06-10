@@ -1,0 +1,51 @@
+IPK,Nilai_Matematika,Nilai_BInggris,Nilai_IPA,Minat_Coding,Minat_Bisnis,Minat_Elektro,Minat_Logistik,Kemampuan_Analitik,Psikometri,Gender,Usia,Asal_Sekolah,Jurusan
+4.0,60,100,68,2,5,1,3,67,Feeling,Laki-laki,19,SMA 5,Bisnis Digital
+4.0,85,100,74,2,5,2,4,76,Feeling,Laki-laki,16,SMA 5,Teknik Industri
+4.0,66,100,76,4,4,2,2,89,Feeling,Laki-laki,18,SMA 5,Sistem Informasi
+4.0,82,88,84,5,4,3,3,82,Introvert,Laki-laki,16,SMA 5,Sistem Informasi
+4.0,88,81,91,5,2,2,1,94,Introvert,Laki-laki,18,SMA 5,Teknologi Informasi
+4.0,91,77,94,5,2,3,3,88,Feeling,Laki-laki,16,SMA 5,Teknologi Informasi
+3.79,85,56,79,5,1,3,1,100,Thinking,Laki-laki,16,SMA 5,Rekayasa Perangkat Lunak
+4.0,97,64,100,5,2,3,1,89,Thinking,Laki-laki,16,SMA 5,Teknik Komputer
+4.0,96,79,100,5,1,2,1,98,Thinking,Laki-laki,17,SMA 5,Sains Data
+3.84,74,72,70,2,5,2,4,70,Feeling,Laki-laki,18,SMA 5,Teknik Industri
+4.0,97,52,80,3,1,5,1,100,Feeling,Laki-laki,17,SMA 5,Teknik Telekomunikasi
+4.0,99,68,99,5,1,2,1,87,Extrovert,Perempuan,18,SMA 5,Informatika
+4.0,92,64,100,5,1,2,1,100,Introvert,Laki-laki,16,SMA 5,Informatika
+4.0,100,66,92,4,1,4,1,99,Introvert,Laki-laki,18,SMA 5,Teknik Elektro
+4.0,67,70,100,4,1,4,2,83,Thinking,Laki-laki,18,SMA 5,Teknik Telekomunikasi
+4.0,87,57,93,3,1,4,2,84,Feeling,Perempuan,18,SMA 5,Teknik Elektro
+4.0,100,72,88,5,1,4,1,96,Feeling,Laki-laki,17,SMA 5,Teknik Komputer
+4.0,64,84,87,2,5,2,4,72,Feeling,Laki-laki,17,SMA 5,Teknik Industri
+4.0,62,100,62,3,4,2,3,82,Feeling,Laki-laki,18,SMA 5,Bisnis Digital
+4.0,92,74,95,4,1,5,1,96,Introvert,Laki-laki,18,SMA 5,Teknik Elektro
+3.95,83,75,72,2,5,1,5,79,Thinking,Laki-laki,16,SMA 5,Teknik Industri
+4.0,86,59,92,3,2,4,1,88,Feeling,Laki-laki,18,SMA 5,Teknik Telekomunikasi
+4.0,100,76,88,5,1,4,1,100,Thinking,Laki-laki,17,SMA 5,Teknik Komputer
+4.0,85,89,82,5,4,2,3,83,Feeling,Laki-laki,18,SMA 5,Sistem Informasi
+4.0,99,54,97,5,1,1,1,91,Extrovert,Laki-laki,18,SMA 5,Sains Data
+4.0,100,77,75,5,1,4,1,99,Thinking,Laki-laki,18,SMA 5,Teknologi Informasi
+4.0,88,78,100,5,1,1,1,100,Feeling,Laki-laki,18,SMA 5,Sains Data
+3.76,74,95,55,2,5,1,4,63,Extrovert,Laki-laki,18,SMA 5,Bisnis Digital
+4.0,97,50,83,3,1,5,1,96,Feeling,Laki-laki,18,SMA 5,Teknik Elektro
+4.0,90,76,96,4,1,4,1,93,Introvert,Laki-laki,17,SMA 5,Teknik Komputer
+4.0,100,84,93,5,1,1,1,100,Thinking,Laki-laki,18,SMA 5,Sains Data
+4.0,100,50,95,5,2,3,1,89,Feeling,Laki-laki,18,SMA 5,Rekayasa Perangkat Lunak
+4.0,100,76,90,5,1,2,1,100,Extrovert,Laki-laki,19,SMA 5,Informatika
+4.0,62,100,76,2,5,1,2,71,Introvert,Laki-laki,16,SMA 5,Bisnis Digital
+4.0,92,64,100,5,1,3,1,86,Introvert,Laki-laki,18,SMA 5,Rekayasa Perangkat Lunak
+4.0,80,97,59,2,5,1,3,75,Introvert,Laki-laki,17,SMA 5,Bisnis Digital
+4.0,93,99,75,1,4,1,5,67,Feeling,Laki-laki,18,SMA 5,Teknik Logistik
+4.0,100,61,95,5,1,4,1,93,Extrovert,Laki-laki,19,SMA 5,Teknik Komputer
+4.0,100,67,100,3,1,5,2,89,Introvert,Laki-laki,17,SMA 5,Teknik Telekomunikasi
+4.0,79,83,66,2,4,1,5,70,Introvert,Laki-laki,17,SMA 5,Teknik Logistik
+4.0,73,84,72,2,3,1,4,70,Thinking,Laki-laki,18,SMA 5,Teknik Logistik
+4.0,94,87,89,3,2,3,3,95,Extrovert,Laki-laki,16,SMA 5,Teknologi Informasi
+4.0,72,92,69,5,4,2,2,75,Thinking,Perempuan,16,SMA 5,Sistem Informasi
+4.0,94,54,94,3,1,4,2,98,Thinking,Laki-laki,17,SMA 5,Teknik Elektro
+4.0,90,68,96,5,1,2,1,85,Extrovert,Laki-laki,16,SMA 5,Sains Data
+4.0,100,65,97,4,2,3,3,100,Feeling,Laki-laki,17,SMA 5,Teknologi Informasi
+4.0,94,77,99,4,1,1,1,87,Feeling,Laki-laki,19,SMA 5,Informatika
+4.0,78,100,65,3,4,1,4,66,Thinking,Laki-laki,16,SMA 5,Teknik Logistik
+4.0,100,72,100,5,1,3,1,93,Extrovert,Laki-laki,19,SMA 5,Rekayasa Perangkat Lunak
+4.0,77,85,82,2,5,2,3,80,Feeling,Laki-laki,18,SMA 5,Teknik Industri

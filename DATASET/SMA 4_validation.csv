@@ -1,0 +1,51 @@
+IPK,Nilai_Matematika,Nilai_BInggris,Nilai_IPA,Minat_Coding,Minat_Bisnis,Minat_Elektro,Minat_Logistik,Kemampuan_Analitik,Psikometri,Gender,Usia,Asal_Sekolah,Jurusan
+4.0,94,73,78,5,2,2,1,94,Introvert,Laki-laki,17,SMA 4,Informatika
+3.58,78,75,81,4,1,5,1,75,Extrovert,Laki-laki,18,SMA 4,Teknik Elektro
+3.82,88,74,93,5,1,4,1,71,Introvert,Laki-laki,18,SMA 4,Teknik Komputer
+4.0,100,86,91,4,1,1,1,100,Extrovert,Perempuan,18,SMA 4,Sains Data
+3.48,65,98,55,1,5,1,3,64,Extrovert,Perempuan,17,SMA 4,Bisnis Digital
+3.38,62,58,87,3,1,5,2,78,Extrovert,Perempuan,17,SMA 4,Teknik Telekomunikasi
+3.85,81,71,89,3,1,5,1,68,Introvert,Laki-laki,18,SMA 4,Teknik Elektro
+3.38,50,100,66,2,3,1,5,61,Extrovert,Perempuan,18,SMA 4,Teknik Logistik
+3.01,62,85,54,2,4,1,5,55,Introvert,Perempuan,18,SMA 4,Teknik Logistik
+3.59,72,78,71,3,4,1,4,67,Extrovert,Perempuan,18,SMA 4,Teknik Industri
+3.4,60,91,74,3,5,1,4,60,Extrovert,Perempuan,18,SMA 4,Teknik Industri
+3.21,71,100,52,4,4,2,3,80,Introvert,Laki-laki,18,SMA 4,Sistem Informasi
+4.0,90,76,89,5,2,1,1,90,Introvert,Perempuan,18,SMA 4,Sains Data
+3.89,83,72,82,3,1,5,2,91,Introvert,Perempuan,18,SMA 4,Teknik Telekomunikasi
+4.0,88,77,87,4,2,3,3,91,Extrovert,Perempuan,17,SMA 4,Teknologi Informasi
+3.63,83,62,91,5,1,3,1,75,Extrovert,Perempuan,18,SMA 4,Rekayasa Perangkat Lunak
+3.34,64,95,67,2,4,1,5,62,Introvert,Laki-laki,19,SMA 4,Teknik Logistik
+3.46,81,58,82,2,1,5,2,78,Introvert,Laki-laki,16,SMA 4,Teknik Telekomunikasi
+3.73,85,75,76,4,2,3,2,87,Extrovert,Perempuan,20,SMA 4,Teknologi Informasi
+3.84,84,95,63,4,4,2,4,74,Extrovert,Perempuan,16,SMA 4,Sistem Informasi
+3.38,82,61,81,3,1,5,1,87,Introvert,Perempuan,18,SMA 4,Teknik Elektro
+3.88,95,68,88,5,1,4,1,100,Extrovert,Perempuan,16,SMA 4,Teknik Komputer
+3.46,63,76,50,1,5,1,3,63,Introvert,Perempuan,16,SMA 4,Bisnis Digital
+3.27,77,84,56,3,4,1,4,78,Introvert,Perempuan,17,SMA 4,Teknik Industri
+4.0,95,89,91,5,1,1,1,100,Extrovert,Laki-laki,18,SMA 4,Sains Data
+4.0,100,84,96,5,1,1,2,87,Extrovert,Laki-laki,18,SMA 4,Sains Data
+3.84,68,100,69,2,4,2,5,60,Introvert,Perempuan,16,SMA 4,Teknik Logistik
+3.43,66,95,78,2,4,1,4,62,Extrovert,Laki-laki,16,SMA 4,Teknik Industri
+3.42,60,90,65,4,4,3,4,73,Thinking,Laki-laki,18,SMA 4,Sistem Informasi
+4.0,82,74,86,2,1,5,2,78,Introvert,Perempuan,18,SMA 4,Teknik Telekomunikasi
+3.45,61,97,68,2,5,1,4,62,Extrovert,Laki-laki,18,SMA 4,Teknik Industri
+3.29,51,95,61,1,5,1,4,55,Introvert,Laki-laki,18,SMA 4,Bisnis Digital
+3.93,84,96,82,4,2,2,2,84,Extrovert,Perempuan,17,SMA 4,Teknologi Informasi
+4.0,98,90,84,5,2,2,1,97,Extrovert,Perempuan,16,SMA 4,Informatika
+4.0,100,86,82,5,3,2,1,86,Extrovert,Perempuan,19,SMA 4,Informatika
+3.34,90,54,89,5,2,4,1,100,Introvert,Laki-laki,18,SMA 4,Teknik Komputer
+4.0,87,88,87,4,2,3,2,97,Introvert,Perempuan,18,SMA 4,Teknologi Informasi
+3.92,89,73,89,5,1,4,1,79,Extrovert,Perempuan,18,SMA 4,Rekayasa Perangkat Lunak
+3.63,80,65,73,5,1,2,1,69,Introvert,Perempuan,16,SMA 4,Informatika
+3.34,63,99,62,2,5,2,3,59,Extrovert,Laki-laki,17,SMA 4,Bisnis Digital
+3.85,92,65,89,2,2,5,1,83,Extrovert,Laki-laki,18,SMA 4,Teknik Elektro
+3.86,100,68,100,5,1,4,1,100,Extrovert,Laki-laki,18,SMA 4,Teknik Komputer
+3.69,75,74,89,3,1,5,2,69,Feeling,Perempuan,18,SMA 4,Teknik Telekomunikasi
+3.37,100,54,86,3,1,5,1,86,Extrovert,Perempuan,18,SMA 4,Teknik Elektro
+3.29,76,77,77,5,3,2,1,89,Introvert,Laki-laki,18,SMA 4,Informatika
+3.71,71,95,50,4,4,2,2,55,Thinking,Perempuan,17,SMA 4,Sistem Informasi
+3.83,96,77,90,4,1,3,1,94,Extrovert,Perempuan,17,SMA 4,Rekayasa Perangkat Lunak
+4.0,92,82,83,4,1,4,1,100,Introvert,Laki-laki,18,SMA 4,Rekayasa Perangkat Lunak
+3.71,50,95,80,2,4,1,5,51,Extrovert,Laki-laki,17,SMA 4,Teknik Logistik
+3.58,72,100,55,1,5,1,4,72,Extrovert,Perempuan,16,SMA 4,Bisnis Digital

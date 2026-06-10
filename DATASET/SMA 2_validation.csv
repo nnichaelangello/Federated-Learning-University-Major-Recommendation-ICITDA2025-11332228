@@ -1,0 +1,51 @@
+IPK,Nilai_Matematika,Nilai_BInggris,Nilai_IPA,Minat_Coding,Minat_Bisnis,Minat_Elektro,Minat_Logistik,Kemampuan_Analitik,Psikometri,Gender,Usia,Asal_Sekolah,Jurusan
+3.53,73,50,100,3,1,5,2,69,Thinking,Laki-laki,17,SMA 2,Teknik Telekomunikasi
+3.4,64,83,66,2,4,1,4,87,Thinking,Laki-laki,16,SMA 2,Bisnis Digital
+4.0,89,57,98,4,1,1,1,88,Thinking,Laki-laki,18,SMA 2,Sains Data
+3.01,53,74,57,1,4,1,5,71,Thinking,Laki-laki,17,SMA 2,Teknik Logistik
+3.56,93,62,75,5,1,4,1,76,Thinking,Laki-laki,19,SMA 2,Teknik Komputer
+4.0,100,70,98,5,1,4,1,85,Thinking,Laki-laki,17,SMA 2,Teknik Komputer
+3.75,87,58,78,5,1,3,1,95,Thinking,Laki-laki,17,SMA 2,Rekayasa Perangkat Lunak
+4.0,85,67,73,5,1,3,1,85,Thinking,Laki-laki,18,SMA 2,Informatika
+3.27,74,55,86,3,1,5,1,97,Thinking,Laki-laki,18,SMA 2,Teknik Elektro
+3.96,99,71,94,5,1,1,1,100,Thinking,Laki-laki,17,SMA 2,Sains Data
+3.92,89,52,86,5,2,4,1,99,Thinking,Laki-laki,15,SMA 2,Teknik Komputer
+4.0,99,73,88,5,1,1,1,100,Extrovert,Laki-laki,16,SMA 2,Sains Data
+4.0,92,70,78,5,1,3,1,88,Thinking,Laki-laki,17,SMA 2,Rekayasa Perangkat Lunak
+3.93,91,66,95,5,1,2,1,91,Thinking,Laki-laki,17,SMA 2,Informatika
+3.6,73,100,76,4,3,2,4,82,Thinking,Laki-laki,17,SMA 2,Sistem Informasi
+3.72,75,72,82,5,1,2,1,78,Thinking,Perempuan,17,SMA 2,Informatika
+3.44,72,54,93,3,1,4,1,62,Feeling,Laki-laki,18,SMA 2,Teknik Elektro
+3.54,85,50,69,3,1,5,2,100,Thinking,Laki-laki,18,SMA 2,Teknik Telekomunikasi
+3.61,60,100,53,1,4,1,5,64,Thinking,Laki-laki,18,SMA 2,Teknik Logistik
+3.44,54,82,80,2,4,1,5,58,Thinking,Laki-laki,18,SMA 2,Teknik Logistik
+3.69,93,50,86,5,1,2,1,85,Thinking,Laki-laki,19,SMA 2,Informatika
+3.92,97,50,84,5,1,4,1,100,Extrovert,Laki-laki,18,SMA 2,Teknik Komputer
+3.53,72,88,64,5,4,2,3,76,Thinking,Perempuan,17,SMA 2,Sistem Informasi
+3.78,90,55,81,5,1,2,1,100,Feeling,Laki-laki,17,SMA 2,Informatika
+3.61,52,79,63,2,5,1,4,60,Extrovert,Laki-laki,16,SMA 2,Teknik Industri
+4.0,91,71,81,5,1,3,1,100,Introvert,Perempuan,17,SMA 2,Rekayasa Perangkat Lunak
+3.38,80,63,79,4,1,3,1,93,Thinking,Laki-laki,17,SMA 2,Teknik Komputer
+4.0,95,100,88,4,1,2,1,81,Thinking,Laki-laki,17,SMA 2,Sains Data
+3.06,72,50,87,4,1,5,1,65,Thinking,Laki-laki,18,SMA 2,Teknik Elektro
+3.81,82,68,95,5,1,1,1,88,Thinking,Laki-laki,17,SMA 2,Sains Data
+3.65,86,65,72,5,1,3,1,94,Thinking,Laki-laki,16,SMA 2,Rekayasa Perangkat Lunak
+3.83,94,59,89,5,1,2,1,83,Introvert,Laki-laki,16,SMA 2,Informatika
+3.9,99,58,83,5,1,2,2,88,Thinking,Laki-laki,18,SMA 2,Informatika
+3.67,93,76,75,5,1,2,1,92,Introvert,Laki-laki,18,SMA 2,Informatika
+4.0,96,63,91,5,1,3,2,79,Thinking,Laki-laki,18,SMA 2,Rekayasa Perangkat Lunak
+4.0,93,70,100,5,1,1,1,88,Feeling,Laki-laki,19,SMA 2,Sains Data
+3.55,83,67,69,5,2,2,2,87,Thinking,Laki-laki,18,SMA 2,Informatika
+4.0,82,70,93,3,1,5,2,65,Thinking,Laki-laki,18,SMA 2,Teknik Telekomunikasi
+4.0,68,90,76,4,4,2,3,66,Thinking,Laki-laki,20,SMA 2,Sistem Informasi
+4.0,92,59,96,5,2,3,1,84,Feeling,Laki-laki,19,SMA 2,Teknik Komputer
+3.9,93,70,93,5,1,1,1,100,Feeling,Laki-laki,19,SMA 2,Sains Data
+4.0,94,65,95,5,2,3,1,83,Thinking,Laki-laki,17,SMA 2,Rekayasa Perangkat Lunak
+3.73,70,88,82,2,5,1,4,69,Thinking,Laki-laki,16,SMA 2,Teknik Industri
+3.89,72,65,95,5,1,4,1,83,Thinking,Laki-laki,17,SMA 2,Teknik Komputer
+3.1,80,51,70,3,1,4,1,78,Extrovert,Laki-laki,18,SMA 2,Teknik Elektro
+3.58,65,74,68,1,5,1,4,63,Thinking,Laki-laki,17,SMA 2,Bisnis Digital
+3.75,100,65,90,5,1,4,1,70,Thinking,Perempuan,17,SMA 2,Teknik Komputer
+3.83,77,87,79,4,2,1,1,92,Thinking,Laki-laki,19,SMA 2,Sains Data
+3.38,78,54,73,4,2,5,1,78,Thinking,Laki-laki,16,SMA 2,Teknik Elektro
+3.8,91,64,88,5,1,1,1,87,Thinking,Perempuan,18,SMA 2,Sains Data
